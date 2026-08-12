@@ -1,0 +1,13 @@
+arjun
+
+Ai  Engineer
+
+Skills:
+Python, SQL, Machine Learning, NLP, Docker mlops
+
+Experience:
+3 years of experience developing Python applications and
+machine learning solutions.
+
+Education:
+B.Tech in Computer Science Engineering.

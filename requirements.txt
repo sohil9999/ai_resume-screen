@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+pydantic
+pymupdf
+python-docx
+sentence-transformers
+faiss-cpu
+pandas
+streamlit
+pytest

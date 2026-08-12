@@ -1,0 +1,27 @@
+AI Engineer
+
+We are looking for an AI Engineer with at least 2 years of
+experience in developing machine learning and AI applications.
+
+Required Skills:
+- Python
+- Machine Learning
+- NLP
+- SQL
+- Docker
+
+Preferred Skills:
+- AWS
+- Kubernetes
+- LangChain
+- Generative AI
+
+Education:
+Bachelor's degree in Computer Science, Artificial Intelligence,
+Data Science, or a related field.
+
+Responsibilities:
+- Develop and deploy machine learning applications.
+- Build NLP solutions.
+- Develop AI-powered applications.
+- Work with engineering teams to deploy models.
